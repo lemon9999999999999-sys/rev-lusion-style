@@ -1,0 +1,30 @@
+.work{background:var(--bg);padding:6vh var(--pad) 16vh;position:relative}
+.work-head{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:8vh}
+.work-head h2{font-size:clamp(44px,8vw,140px);line-height:.92;letter-spacing:-.055em;font-weight:500}
+.work-head p{font-size:clamp(17px,1.5vw,22px);line-height:1.4;max-width:24em;justify-self:end}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:56px 22px}
+.card{display:block;position:relative}
+.card:nth-child(even){margin-top:14vh}
+.card-img{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:4/3;background:#ddd;transform:translateZ(0)}
+.card-img img{width:100%;height:100%;object-fit:cover;transform:scale(1.15);transition:transform 1.4s var(--ease)}
+.card:hover .card-img img{transform:scale(1)}
+.card-img::after{content:"View";position:absolute;right:18px;bottom:18px;background:#fff;color:#000;border-radius:40px;padding:10px 20px;font-size:14px;font-weight:500;transform:translateY(160%);transition:transform .6s var(--ease)}
+.card:hover .card-img::after{transform:none}
+.card-meta{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;padding-top:16px}
+.card-title{font-size:clamp(24px,2.6vw,40px);letter-spacing:-.04em;font-weight:500;line-height:1;height:1.05em;overflow:hidden;display:block}
+.card-title span{display:block;transition:transform .7s var(--ease)}
+.card-title span+span{display:none}
+.roll{display:inline-block;overflow:hidden;height:1.05em;vertical-align:top}
+.roll i{display:block;height:1.05em;line-height:1.05;font-style:normal;white-space:pre;transition:transform .7s var(--ease);transition-delay:calc(var(--i)*18ms)}
+.roll i::after{content:attr(data-c);display:block}
+.card:hover .roll i{transform:translateY(-100%)}
+.card-tags{font-size:13px;opacity:.55;text-align:right;max-width:15em;line-height:1.3}
+.center{display:flex;justify-content:center;margin-top:12vh}
+
+@media(max-width:820px){
+  .work-head{grid-template-columns:1fr}
+  .work-head p{justify-self:start}
+  .cards{grid-template-columns:1fr;gap:40px}
+  .card:nth-child(even){margin-top:0}
+  .card-tags{display:none}
+}
