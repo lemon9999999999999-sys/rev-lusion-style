@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lusion - Award Winning 3D and Interactive Web Studio</title>
+<meta name="description" content="We create 3D visual storytelling and interactive web experiences that help brands stand out.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/sections.css">
+<link rel="stylesheet" href="css/work.css">
+</head>
+<body>
+
+<div id="loader">
+  <div class="loader-count"><span id="loaderNum">0</span></div>
+  <div class="loader-text">preparing something...</div>
+  <div class="loader-bar"><i id="loaderBar"></i></div>
+</div>
+
+<canvas id="gl"></canvas>
+<div id="cursor"><span>Play</span></div>
+
+<header id="header">
+  <a href="#home" class="logo" aria-label="Go to home page">
+    <svg viewBox="0 0 120 24" height="22"><text x="0" y="19" font-family="Inter Tight" font-weight="600" font-size="22" letter-spacing="-0.5" fill="currentColor">LUSION</text></svg>
+  </a>
+  <div class="header-right">
+    <a href="#contact" class="pill pill-ghost">Let's talk</a>
+    <button class="pill pill-dark" id="menuBtn" aria-label="Menu button"><span class="m-open">Menu</span><span class="m-close">Close</span></button>
+  </div>
+</header>
+
+<nav id="menu">
+  <ul>
+    <li><a href="#home" data-n="01">Home</a></li>
+    <li><a href="#about" data-n="02">About us</a></li>
+    <li><a href="#work" data-n="03">Projects</a></li>
+    <li><a href="#contact" data-n="04">Contact</a></li>
+  </ul>
+  <form class="news" onsubmit="return false">
+    <label>Subscribe to our newsletter</label>
+    <div><input type="email" placeholder="Your email"><button type="submit">&rarr;</button></div>
+  </form>
+</nav>
+
+<main id="main">
+
+<section id="home" class="hero">
+  <h1 class="hero-title">
+    <span class="line"><span>We create 3D visual storytelling</span></span>
+    <span class="line"><span>and interactive web experiences</span></span>
+    <span class="line"><span>that help brands stand out</span></span>
+  </h1>
+  <div class="scroll-hint"><span>scroll to explore</span><i></i></div>
+</section>
+
+<section class="intro" id="intro">
+  <div class="intro-grid">
+    <h2 class="reveal">Bold Ideas,<br>Brought to Life</h2>
+    <div class="intro-body">
+      <p class="reveal">We combine design, motion, 3D, and development to create digital experiences that feel visually striking and technically seamless. From campaign launches to immersive brand worlds, we build work that captures attention and invites interaction.</p>
+      <div class="btn-row reveal">
+        <a href="#about" class="pill pill-dark big">Our Approach</a>
+        <a href="#reel" class="pill pill-ghost big" id="reelBtn">&#9654; Play Reel</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reel-sec" id="reel">
+  <div class="reel-frame" id="reelFrame">
+    <img src="img/reel.jpg" alt="Showreel">
+    <div class="reel-play"><span>&#9654;</span></div>
+    <div class="reel-label">Showreel 2026</div>
+  </div>
+</section>
+
+<section class="work" id="work">
+  <div class="work-head">
+    <h2 class="reveal">Featured Work</h2>
+    <p class="reveal">A selection of immersive digital experiences created for ambitious brands and forward thinking teams.</p>
+  </div>
+  <div class="cards" id="cards"></div>
+  <div class="center"><a href="#work" class="pill pill-dark big">See all projects</a></div>
+</section>
+
+<section class="about" id="about">
+  <div class="about-top">
+    <h2 class="reveal">Where Creative Ideas Become Immersive Experiences</h2>
+    <p class="reveal">We do not chase trends or produce work that looks like everyone else. We focus on creating visually distinctive digital experiences that reflect your brand, engage your audience, and make people remember what they saw. Our process blends creative direction, 3D craft, and interactive development to build tailored digital journeys that feel original, polished, and built for impact.</p>
+  </div>
+  <div class="stats">
+    <div><b data-count="12">0</b><span>Years of craft</span></div>
+    <div><b data-count="150">0</b><span>Projects shipped</span></div>
+    <div><b data-count="60">0</b><span>Awards won</span></div>
+    <div><b data-count="30">0</b><span>Creative minds</span></div>
+  </div>
+  <div class="big-words" id="bigWords">Step into a new world and let your imagination run wild</div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="contact-inner">
+    <h2 class="reveal">Is Your Big Idea<br>Ready to Go Wild?</h2>
+    <a href="mailto:business@lusion.co" class="lets" id="lets"><span class="lets-t">Let's work together!</span><span class="lets-a">&nearr;</span></a>
+  </div>
+  <footer>
+    <div class="f-col"><small>Address</small><p>Suite 2 9 Marsh Street<br>Bristol, BS1 4AA<br>United Kingdom</p></div>
+    <div class="f-col"><small>Social</small><p><a href="#">Twitter / X</a><br><a href="#">Instagram</a><br><a href="#">Linkedin</a></p></div>
+    <div class="f-col"><small>General enquires</small><p><a href="mailto:hello@lusion.co">hello@lusion.co</a></p><small class="mt">New business</small><p><a href="mailto:business@lusion.co">business@lusion.co</a></p></div>
+    <div class="f-col"><small>Subscribe to our newsletter</small><form onsubmit="return false" class="f-news"><input type="email" placeholder="Your email"><button>&rarr;</button></form></div>
+    <div class="f-bottom"><span>&copy;2026 LUSION Creative Studio</span><span>R&amp;D: labs.lusion.co</span><span>Built with &#10084;</span></div>
+  </footer>
+</section>
+
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/scene.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
